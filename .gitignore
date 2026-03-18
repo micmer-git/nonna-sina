@@ -1,0 +1,30 @@
+# Source PDF
+*.pdf
+
+# Python scripts (build tools, not needed on site)
+*.py
+
+# Heavy/unused extracted assets
+assets/full_page.png
+assets/embedded_*
+assets/section_hero.*
+assets/section_letter.*
+assets/section_mi_presento.*
+assets/section_strawberry.*
+assets/section_ordina.*
+assets/section_colazione.*
+assets/section_nature.*
+assets/section_tappe.*
+assets/section_clouds.*
+assets/section_contact.*
+assets/section_footer.*
+assets/section_brie_strip.png
+assets/element_brie_strip_full.png
+assets/element_tappe_text.png
+assets/element_footer_full.png
+assets/element_flower_hero.png
+assets/element_crown.png
+assets/element_diamonds.png
+assets/element_flower_small_1.png
+assets/element_stamp_circle.png
+# assets/notebook_paper.png  # used in HTML
